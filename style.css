@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height:100vh;
+    background: linear-gradient(180deg, #a9caff 0.000%, #b8cbff 16.667%, #d3cbff 33.333%, #f0c8f9 50.000%, #ffc5f1 66.667%, #ffc0ec 83.333%, #ffbaec 100.000%);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container {
+    position: absolute;
+    transform: translate(-50%,-50%);
+    top: 50%;
+    left:50%;
+    width: 30%;
+    min-width: 300px;
+    border: 2px solid #fff;
+    padding: 30px 20px;
+    
+}
+.newtask {
+    position: relative;
+    padding: 30px 20px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+.newtask input{
+    outline: none;
+    font-size: 14px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    height:40px;
+    color: #d1d1d1;
+    width:60%;
+    padding-left:10px;
+    border-radius:5px;
+    border: 2px solid #ffbaec ;
+}
+.newtask input:focus{
+    border: 2px solid #a9caff ;
+}
+.tasks{
+    position: relative;
+    padding: 30px 20px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    margin-top: 40px;
+}
+.newtask button {
+    position: relative;
+    float:right;
+    height:40px;
+    padding: 0px 10px;
+    background-color: #ffbaec;
+    font-size: 14px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.newtask button:hover{
+    background-color: #a9caff;
+}
+p.par {
+    text-align:center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #8b8b8b;
+    font-size: 14px;
+}
+.task{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #a9caff;
+    padding: 16px 5px;
+}
+.delete{
+padding:10px;
+border:none;
+background-color: #ffbaec;
+border-radius: 5px;
+color: #141414;
+cursor: pointer;
+}
